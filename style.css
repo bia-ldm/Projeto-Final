@@ -1,0 +1,196 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f3f5f9;
+  color: #222;
+}
+
+header {
+  background: #3949ab;
+  color: #fff;
+  padding: 16px 24px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1.2fr 1.8fr;
+  grid-template-rows: auto auto;
+  gap: 16px;
+  padding: 16px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+#sec-form {
+  grid-column: 1 / 2;
+  grid-row: 1 / 3;
+}
+
+#sec-listagem {
+  grid-column: 2 / 3;
+  grid-row: 1 / 2;
+}
+
+#sec-gamificacao {
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+  font-size: 1.3rem;
+}
+
+.form-group {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+.form-group input,
+.form-group select {
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+.form-inline {
+  display: flex;
+  gap: 8px;
+}
+
+.form-inline .form-group {
+  flex: 1;
+}
+
+button {
+  padding: 8px 14px;
+  border-radius: 4px;
+  border: none;
+  background: #3949ab;
+  color: #fff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #303f9f;
+}
+
+.alert {
+  margin: 8px 0;
+  padding: 8px;
+  border-radius: 4px;
+  background: #ffebee;
+  color: #b71c1c;
+  font-size: 0.9rem;
+}
+
+.hidden {
+  display: none;
+}
+
+.filtros {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+#tabela-alunos {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+#tabela-alunos th,
+#tabela-alunos td {
+  border: 1px solid #ddd;
+  padding: 6px 8px;
+  text-align: left;
+}
+
+#tabela-alunos thead {
+  background: #e8eaf6;
+}
+
+#tabela-alunos tbody tr {
+  cursor: pointer;
+}
+
+#tabela-alunos tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+#tabela-alunos tbody tr:hover {
+  background: #e3f2fd;
+}
+
+.hint {
+  font-size: 0.8rem;
+  color: #555;
+  margin-top: 6px;
+}
+
+#aluno-selecionado,
+#info-media {
+  margin-bottom: 6px;
+}
+
+.desafio {
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+}
+
+#pergunta-desafio {
+  margin: 8px 0;
+  font-weight: bold;
+}
+
+.feedback {
+  margin-top: 6px;
+  font-size: 0.9rem;
+}
+
+.feedback.ok {
+  color: #1b5e20;
+}
+
+.feedback.erro {
+  color: #b71c1c;
+}
+
+/* Responsivo simples */
+@media (max-width: 900px) {
+  .container {
+    display: block;
+  }
+
+  #sec-form,
+  #sec-listagem,
+  #sec-gamificacao {
+    grid-column: auto;
+    grid-row: auto;
+    margin-bottom: 16px;
+  }
+}
