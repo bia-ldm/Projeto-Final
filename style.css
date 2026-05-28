@@ -180,17 +180,23 @@ button:hover {
   color: #b71c1c;
 }
 
-/* Responsivo simples */
+/* Responsivo */
 @media (max-width: 900px) {
   .container {
-    display: block;
+    display: flex;
+    flex-direction: column;
   }
 
-  #sec-form,
-  #sec-listagem,
+  #sec-form {
+    order: 1;
+  }
+
+  #sec-listagem {
+    order: 2;
+  }
+
   #sec-gamificacao {
-    grid-column: auto;
-    grid-row: auto;
-    margin-bottom: 16px;
+    order: 3;
   }
 }
+
