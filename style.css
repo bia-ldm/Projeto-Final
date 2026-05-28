@@ -180,7 +180,7 @@ button:hover {
   color: #b71c1c;
 }
 
-/* Responsivo */
+
 @media (max-width: 900px) {
   .container {
     display: flex;
@@ -197,6 +197,10 @@ button:hover {
 
   #sec-gamificacao {
     order: 3;
+  }
+}
+
+
   }
 }
 
